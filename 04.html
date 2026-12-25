@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Регистрация</title>
+<style>
+.signup { display: grid; gap: 12px; max-width: 320px; }
+.signup__input { padding: 8px; border: 1px solid #777; font-size: 1rem; }
+:focus-visible { outline: 2px solid #3b57d4; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<form class="signup" method="post">
+  <h2 class="signup__title">Регистрация</h2>
+  <label for="email">Email</label>
+  <input class="signup__input" id="email" name="email" type="email" autocomplete="email" required>
+  <label for="phone">Телефон</label>
+  <input class="signup__input" id="phone" name="phone" type="tel" autocomplete="tel" required>
+  <label for="password">Пароль</label>
+  <input class="signup__input" id="password" name="password" type="password" autocomplete="new-password" required>
+  <fieldset class="signup__gender">
+    <legend>Пол</legend>
+    <label><input type="radio" name="gender" value="male"> М</label>
+    <label><input type="radio" name="gender" value="female"> Ж</label>
+  </fieldset>
+  <label><input type="checkbox" name="agree" required> Согласен с правилами</label>
+  <button class="signup__button" type="submit">Создать аккаунт</button>
+</form>
+</body>
+</html>
